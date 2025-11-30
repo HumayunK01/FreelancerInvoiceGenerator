@@ -23,7 +23,7 @@ A single-purpose, client-side invoice generator built for freelancers. Create, p
 
 1. Clone the repository:
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/HumayunK01/FreelancerInvoiceGenerator.git
    ```
 
 2. Install dependencies:
@@ -37,7 +37,3 @@ A single-purpose, client-side invoice generator built for freelancers. Create, p
    ```
 
 4. Open your browser and navigate to the local server address (usually `http://localhost:8080`).
-
-## License
-
-MIT
